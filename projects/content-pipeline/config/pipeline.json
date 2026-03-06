@@ -1,0 +1,33 @@
+{
+  "sources": {
+    "hackernews": {
+      "enabled": true,
+      "url": "https://hn.algolia.com/api/v1/search_by_date",
+      "tags": ["ai", "machine-learning", "openai", "claude", "llm"],
+      "min_score": 50
+    },
+    "reddit": {
+      "enabled": true,
+      "subreddits": ["MachineLearning", "artificial", "LocalLLaMA", "OpenAI"],
+      "limit": 10
+    },
+    "rss": {
+      "enabled": true,
+      "feeds": [
+        "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "https://techcrunch.com/category/artificial-intelligence/feed/"
+      ]
+    }
+  },
+  "output": {
+    "formats": ["markdown", "wechat", "twitter"],
+    "max_length": {
+      "wechat": 2000,
+      "twitter": 280
+    }
+  },
+  "storage": {
+    "data_dir": "./data",
+    "output_dir": "./output"
+  }
+}

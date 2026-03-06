@@ -1,0 +1,4 @@
+requests[socks]
+trafilatura
+beautifulsoup4
+lxml

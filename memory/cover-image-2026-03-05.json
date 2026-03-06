@@ -1,0 +1,20 @@
+{
+  "cover_image_description": "AI主题封面图 - 通义千问离职事件",
+  "dimensions": "900x500px",
+  "design": {
+    "background": "深蓝色渐变背景 (linear-gradient 135deg, #0f0c29, #1a137e, #251474)",
+    "elements": [
+      "🤖 大机器人为中心图标",
+      "标题文字: 阿里千问负责人离职",
+      "副标题: 开源大模型时代的重大人事变动",
+      "橙色渐变标签: 每日AI热点"
+    ],
+    "colors": {
+      "primary": "#FF6B35 (橙红色)",
+      "secondary": "#F7931E (橙色)",
+      "text": "#FFFFFF (白色)"
+    },
+    "style": "科技感、渐变、发光效果"
+  },
+  "note": "由于技术限制，封面图需要手动生成或使用其他图像工具"
+}

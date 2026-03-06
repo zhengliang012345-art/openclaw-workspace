@@ -1,0 +1,42 @@
+[
+  {
+    "id": "65cb3aa3-ca7e-4f58-b8c6-7eb8f86ba1a2",
+    "name": "工作日效率提升思考",
+    "schedule": "0 17 * * 1-5",
+    "timezone": "Asia/Shanghai",
+    "enabled": true,
+    "description": "每天17:00提供AI学习、AI应用、阅读、投资建议中的效率提升建议"
+  },
+  {
+    "id": "c9551a27-0190-47bf-96d2-e1331c01cfe9",
+    "name": "工作日OpenClaw创新探索",
+    "schedule": "30 17 * * 1-5",
+    "timezone": "Asia/Shanghai",
+    "enabled": true,
+    "description": "每天17:30探索OpenClaw新用法和公众号创作工作流优化"
+  },
+  {
+    "id": "1f10f452-b543-4edf-979c-7d1f2be154ad",
+    "name": "每周文章数据复盘",
+    "schedule": "0 19 * * 5",
+    "timezone": "Asia/Shanghai",
+    "enabled": true,
+    "description": "每周五19:00进行文章数据复盘和创新探索"
+  },
+  {
+    "id": "6761ac29-4ea7-47d8-9438-209cec07f7f4",
+    "name": "每日AI文章生成",
+    "schedule": "0 10 * * *",
+    "timezone": "Asia/Shanghai",
+    "enabled": true,
+    "description": "每天10:00生成AI公众号文章并上传到微信草稿箱"
+  },
+  {
+    "id": "0e3a3b8e-531d-4c57-bc35-1cbeaa1c4462",
+    "name": "每日AI新闻整理",
+    "schedule": "10 14 * * *",
+    "timezone": "Asia/Shanghai",
+    "enabled": true,
+    "description": "每天14:10整理AI新闻并发送到飞书"
+  }
+]

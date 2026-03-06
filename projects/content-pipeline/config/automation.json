@@ -1,0 +1,24 @@
+{
+  "version": "3.0",
+  "name": "内容创作流水线 - 全自动版",
+  "features": [
+    "热点自动抓取",
+    "LLM 自动生成文章",
+    "飞书文档协作",
+    "微信公众号自动发布"
+  ],
+  "workflow": "全自动：热点 → 文章 → 审核 → 自动发布",
+  "requirements": {
+    "wechat": {
+      "app_id": "wx41849fc837672529",
+      "app_secret": "28785c9eee09bab51490ba60da5b5277",
+      "token": "OpenClawAuto2026",
+      "encoding_aes_key": "",
+      "original_id": ""
+    },
+    "server": {
+      "domain": "",
+      "ssl": true
+    }
+  }
+}

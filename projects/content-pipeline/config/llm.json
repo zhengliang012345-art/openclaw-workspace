@@ -1,0 +1,24 @@
+{
+  "llm": {
+    "provider": "kimi",
+    "model": "kimi-k2-071722-preview",
+    "api_base": "https://api.moonshot.cn/v1",
+    "api_key": "${KIMI_API_KEY}",
+    "max_tokens": 2000,
+    "temperature": 0.7
+  },
+  "feishu": {
+    "enabled": true,
+    "folder_token": "",
+    "default_template": "content_template"
+  },
+  "content": {
+    "style": "professional",
+    "language": "zh-CN",
+    "min_length": 800,
+    "max_length": 2000,
+    "include_summary": true,
+    "include_analysis": true,
+    "include_insights": true
+  }
+}
